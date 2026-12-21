@@ -1,0 +1,12 @@
+receptor = role6_recepteur.pdbqt
+ligand = sitagliptine.pdbqt
+center_x = 41.99
+center_y = -72.89
+center_z = 85.15
+size_x = 22
+size_y = 20
+size_z = 22
+exhaustiveness = 8
+num_modes = 9
+seed = 12345
+out = sitagliptine_out.pdbqt
